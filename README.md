@@ -1,6 +1,6 @@
 # skills-software-engineer
 
-Agent skills for the Software Engineer role: one workflow that takes a request from intent to a shipped change, with a check behind every step. Each skill is a directory under `skills/` holding a `SKILL.md`. Every skill is callable as a slash command, and every workflow ends at one command, `scripts/verify.sh`, which the repository itself creates for the project it runs in.
+35 agent skills for the Software Engineer role: one workflow that takes a request from intent to a shipped change, with a check behind every step. Each skill is a directory under `skills/` holding a `SKILL.md`. Every skill is callable as a slash command, and every workflow ends at one command, `scripts/verify.sh`, which the repository itself creates for the project it runs in.
 
 ## Skills
 
@@ -28,6 +28,9 @@ Agent skills for the Software Engineer role: one workflow that takes a request f
 - `implement-in-slices`: build in thin slices, each verified before the next.
 - `design-interfaces`: design an API or module boundary that is hard to misuse.
 - `apply-typescript-discipline`: make wrong states impossible to write in TypeScript.
+- `apply-python-discipline`: make wrong states unrepresentable in Python, with a strict type check.
+- `apply-go-discipline`: handle every error, wrap it with context, and leak no goroutine.
+- `apply-rust-discipline`: encode invariants in types, return Result, avoid panic.
 - `build-ui`: build a screen or component that fits the design system and works for everyone.
 - `simplify-code`: remove complexity from working code without changing what it does.
 

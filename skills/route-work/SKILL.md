@@ -47,6 +47,9 @@ If the proof cannot be named yet, the first step is not implementation. Route to
 | A feature larger than one file | Build | `implement-in-slices` |
 | A module boundary, an endpoint, a public type | Build | `design-interfaces` |
 | Any `.ts` or `.tsx` change | Build | `apply-typescript-discipline` |
+| Any `.py` change | Build | `apply-python-discipline` |
+| Any `.go` change | Build | `apply-go-discipline` |
+| Any `.rs` change | Build | `apply-rust-discipline` |
 | A screen, a component, a layout, a theme | Build | `build-ui` |
 | Working code that is hard to read | Build | `simplify-code` |
 | No scripted way to prove the app works | Prove | `build-verify-harness` |
