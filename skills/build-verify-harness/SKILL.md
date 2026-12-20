@@ -79,6 +79,26 @@ Fix what fails, and run cleanup after every failed iteration too, so broken atte
 
 A harness that was never executed is a draft, not a deliverable. If you proved it against a stand-in for the real target, list every setup step the stand-in did that the target will not.
 
+### 6. Prove the harness can fail
+
+A harness that always exits zero is not a check, it is a rubber stamp. Prove it fails before you rely on it.
+
+1. Pick one mapped feature: the one the smoke stage drives.
+2. Break it deliberately, in the smallest way that changes what a user sees.
+3. Run `scripts/verify.sh`. It must exit non-zero, and its output must name the stage that failed and the feature that broke.
+4. Record the proof in `.verify/README.md`: the date, the feature name, the command, and the first lines of the failing output.
+5. Restore the breakage, run `scripts/verify.sh` again, and confirm it exits zero.
+
+If `scripts/verify.sh` still exits zero while the feature is broken, the harness is hollow. It cannot be used as proof of anything until the smoke stage actually drives the app and fails when the app is wrong.
+
+**The record expires.** It is only evidence while the harness has not changed underneath it. Compare the record's date with the last commit that touched the harness:
+
+```
+git log -1 --format=%cs -- scripts/verify.sh .verify/
+```
+
+If that date is later than the date in the record, the record is expired: the harness changed and nothing has proven the new one can fail. An expired record is re-proven before anything else, and a maintain pass is not complete while it is expired.
+
 ## Maintain pass
 
 Run when the app has changed and the map may have rotted. The unit of rigor is the feature, not every sentence.
@@ -96,7 +116,7 @@ Pick one outcome and say which:
 3. **Reconcile.** Every feature file has a summary. Merge overlapping recipes into as few app states as practical. Spot-check cited drift. Sweep recent churn for user-facing surfaces missing from the map, and require a concrete source path before calling one missing.
 4. **Live pass.** Required even when the source looks clean. One owner drives everything, following the harness's own launch model: one long-lived instance driven serially, or a fresh isolated session per drive for a short-lived CLI. Exercise every feature at least once, and hold three invariants: doctor before the first drive and after any failed drive; evidence survives every cleanup, checked at its location; nothing a drive started outlives its usefulness.
 5. **Triage.** A wrong user-POV description is doc drift: fix it. Working behavior the harness cannot drive is a harness gap: fix it. Broken app behavior is a product gap: record it for the requester and keep it out of this change.
-6. **Ship or stop.** For changed: one change with proven corrections, every changed file re-read first. For clean or blocked: no change, and an honest coverage report.
+6. **Ship or stop.** Before naming the outcome, check the mutation record against the command above. An expired record means this pass is not complete: re-prove the harness can fail, record it, then name the outcome. For changed: one change with proven corrections, every changed file re-read first. For clean or blocked: no change, and an honest coverage report.
 
 Keep run notes in a scratch location, not in the repository.
 
@@ -109,11 +129,14 @@ Build:
 - `.verify/README.md` has launch, doctor, drive, evidence, cleanup and helpers, all grounded.
 - `.verify/features/` has a README index and three to five feature files.
 - The harness was run end to end once, and its evidence still exists after cleanup.
+- `.verify/README.md` records a mutation proof with a date, the feature name, the command, and the failing output.
+- With that feature deliberately broken, `scripts/verify.sh` exits non-zero and names the failing stage and the feature.
 
 Maintain:
 
 - Every feature file has source coverage and a live drive, or an explicit `verified-unreachable` with the prerequisite and the route attempted.
 - Evidence from the pass still exists after teardown.
+- The mutation record is current: `git log -1 --format=%cs -- scripts/verify.sh .verify/` is not later than the date in the record.
 - The outcome is named: clean, changed, or blocked.
 - No product code was edited.
 
@@ -121,6 +144,8 @@ Maintain:
 
 - A verify script that only runs unit tests.
 - A harness that was written but never run.
+- A verify script that has never failed on a deliberately broken feature.
+- A mutation record older than the last change to the harness.
 - Selectors by coordinates or tab order.
 - A drive that uses a test-only endpoint and calls it proof.
 - Cleanup that deletes the evidence.

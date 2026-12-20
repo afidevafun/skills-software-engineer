@@ -13,6 +13,10 @@ Two questions, both answered with a run rather than an opinion: is this actually
 - A long or unattended run that someone will review afterwards.
 - A claim that something is safe, faster, or unchanged.
 
+## Before the first claim
+
+Every claim in this skill is measured against one command, `scripts/verify.sh`. If the project does not have it, run `build-verify-harness` first. A missing harness is work to finish, not a blocker to record and leave: without the command there is nothing to measure a claim against, and a report written without it is an opinion with a file path in it.
+
 ## Part 1: Prove it against the real thing
 
 A proxy is not proof. These are not proof: the file exists, the tool said it succeeded, the build compiled, the code looks right, a summary of what happened, a cached result from before the last change.
@@ -87,7 +91,13 @@ Every report for a run with a trail ends with an `Attention` section: the review
 - Every row's evidence pointer resolves: open each one.
 - The audit ran, and any gap got a superseding row.
 - The `Attention` section exists, with a reviewer and either flags or an explicit none.
-- `scripts/verify.sh` exits zero.
+- The instrument itself was checked before the zero exit was written:
+  - `test -f scripts/verify.sh` passes. The file exists.
+  - `test -x scripts/verify.sh` passes. The file can be executed.
+  - `grep -n "smoke" scripts/verify.sh` finds the harness smoke stage. A script that only runs unit tests fails this check.
+- `scripts/verify.sh` exits zero, and the run came from the instrument checked above.
+
+If any of the three instrument checks fails, the zero exit is not valid and cannot be reported. The work is to repair the harness with `build-verify-harness`, not to record an exception. A zero from a script that does not exist, cannot run, or never drives the app proves nothing about the app.
 
 ## Red flags
 
