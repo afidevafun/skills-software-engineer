@@ -1,6 +1,6 @@
 ---
 name: se-optimize-performance
-description: Measure before changing speed, and keep only what beats the noise. Use for a slow path, a performance budget, or any claim that something got faster.
+description: Measure before changing speed, and keep what beats noise. Use for a slow path, a performance budget, or any claim that something got faster.
 ---
 
 # Optimize performance

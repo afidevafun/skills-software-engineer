@@ -1,6 +1,6 @@
 ---
 name: se-remove-slop
-description: Cut generated tells from comments, docs and change descriptions. Use on any prose a person will read, and on any comment in a change about to be committed.
+description: Cut generated tells from comments, docs and descriptions. Use on any prose a person will read, and on any comment in a change about to be committed.
 ---
 
 # Remove slop

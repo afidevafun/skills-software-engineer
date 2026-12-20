@@ -1,6 +1,6 @@
 ---
 name: se-plan-verifiable-units
-description: Split work into ordered units that each end in a check you can run. Use when a spec exists and the build needs splitting, or when a task feels too large to start.
+description: Split work into ordered units that each end in a check. Use when a spec exists and the build needs splitting, or when a task feels too large to start.
 ---
 
 # Plan verifiable units

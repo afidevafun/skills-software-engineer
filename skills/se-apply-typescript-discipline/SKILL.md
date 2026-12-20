@@ -1,6 +1,6 @@
 ---
 name: se-apply-typescript-discipline
-description: Make wrong states impossible to write in TypeScript, not just unlikely. Use for any .ts or .tsx change, especially at a boundary where outside data becomes a trusted type.
+description: Make wrong states impossible to write in TypeScript. Use for any .ts or .tsx change, especially at a boundary where outside data becomes a trusted type.
 ---
 
 # TypeScript discipline

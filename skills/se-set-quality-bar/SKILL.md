@@ -1,6 +1,6 @@
 ---
 name: se-set-quality-bar
-description: Write the project's quality floor down as numbers a check can enforce. Use when no bar exists, when checks get argued per change, or when work is produced faster than anyone reads it.
+description: Write the quality floor as numbers a check can enforce. Use when no bar exists, when checks get argued per change, or when work is produced faster than anyone reads it.
 ---
 
 # Set the quality bar

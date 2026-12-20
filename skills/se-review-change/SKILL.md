@@ -1,6 +1,6 @@
 ---
 name: se-review-change
-description: Judge a change before it merges, with findings proven by a run. Use on any diff, including your own, and on a design before it becomes a diff.
+description: Judge a change before it merges, with proof from a run. Use on any diff, including your own, and on a design before it becomes a diff.
 ---
 
 # Review a change

@@ -1,6 +1,6 @@
 ---
 name: se-assess-blast-radius
-description: Find what a change could break somewhere else, before it ships. Use on a small diff that touches shared code, a dependency bump, or a change you do not fully trust.
+description: Find what a change could break elsewhere, before it ships. Use on a small diff that touches shared code, a dependency bump, or a change you do not fully trust.
 ---
 
 # Assess the blast radius

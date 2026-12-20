@@ -1,6 +1,6 @@
 ---
 name: se-implement-in-slices
-description: Build a change in thin slices, each one verified before the next. Use when a feature touches more than one file, or when a unit is large enough to hide its own bugs.
+description: Build in thin slices, each verified before the next. Use when a feature touches more than one file, or when a unit is large enough to hide its own bugs.
 ---
 
 # Implement in slices

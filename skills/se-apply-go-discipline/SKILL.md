@@ -1,6 +1,6 @@
 ---
 name: se-apply-go-discipline
-description: Handle every error, wrap it with context, and leak no goroutine. Use for any .go change, in a service or a library.
+description: Wrap every error with context, and leak no goroutine. Use for any .go change, in a service or a library.
 ---
 
 # Go discipline

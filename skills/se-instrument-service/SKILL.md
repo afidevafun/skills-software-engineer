@@ -1,6 +1,6 @@
 ---
 name: se-instrument-service
-description: Emit the telemetry that makes production behavior answerable. Use when adding logs, metrics, traces or alerts, or when shipping anything that will run in production.
+description: Emit the telemetry that makes production answerable. Use when adding logs, metrics, traces or alerts, or when shipping anything that will run in production.
 ---
 
 # Instrument the service

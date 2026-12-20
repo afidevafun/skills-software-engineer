@@ -1,6 +1,6 @@
 ---
 name: se-harden-security
-description: Treat every external input as hostile and every authorization check as mandatory. Use for input handling, auth, sessions, uploads, outbound fetches, dependencies, personal data, or any AI feature.
+description: Treat every input as hostile, every auth check as required. Use for input handling, auth, sessions, uploads, outbound fetches, dependencies, personal data, or any AI feature.
 ---
 
 # Harden security

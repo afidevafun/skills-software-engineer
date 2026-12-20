@@ -1,6 +1,6 @@
 ---
 name: se-test-in-browser
-description: Check what the page actually does, not what the code suggests it does. Use for any change that renders in a browser, and for layout, console, network or performance defects.
+description: Check what the page actually does, not what code implies. Use for any change that renders in a browser, and for layout, console, network or performance defects.
 ---
 
 # Test in the browser

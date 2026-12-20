@@ -1,6 +1,6 @@
 ---
 name: se-build-ui
-description: Build a screen or component that fits the design system and works for everyone. Use for any new interface, layout, component or theme, and for fixing a visual or interaction defect.
+description: Build UI that fits the design system, usable by everyone. Use for any new interface, layout, component or theme, and for fixing a visual or interaction defect.
 ---
 
 # Build UI

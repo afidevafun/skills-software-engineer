@@ -1,6 +1,6 @@
 ---
 name: se-document-decisions
-description: Record why a decision was made, and notice when a doc has drifted from the code. Use for an architectural choice, a public interface change, or a document that may be stale.
+description: Record why a decision was made, and catch a drifted doc. Use for an architectural choice, a public interface change, or a document that may be stale.
 ---
 
 # Document decisions

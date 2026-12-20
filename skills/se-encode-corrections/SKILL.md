@@ -1,6 +1,6 @@
 ---
 name: se-encode-corrections
-description: Turn a repeated correction into something the repository enforces. Use the second time the same mistake happens, and after any review comment that will recur.
+description: Turn a repeated correction into a rule the repo enforces. Use the second time the same mistake happens, and after any review comment that will recur.
 ---
 
 # Encode corrections

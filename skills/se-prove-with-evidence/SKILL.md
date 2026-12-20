@@ -1,6 +1,6 @@
 ---
 name: se-prove-with-evidence
-description: Prove a claim about the work with the real artifact, and keep a trail a reviewer can follow. Use before declaring anything done, and for long or unattended runs a person will review later.
+description: Prove a claim with the real artifact and a trail to check. Use before declaring anything done, and for long or unattended runs a person will review later.
 ---
 
 # Prove with evidence

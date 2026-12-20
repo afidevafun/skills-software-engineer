@@ -1,6 +1,6 @@
 ---
 name: se-simplify-code
-description: Remove complexity from working code without changing what it does. Use after tests pass and the code is heavier than it needs to be, or when a change left a function hard to follow.
+description: Remove complexity from working code, keeping behavior. Use after tests pass and the code is heavier than it needs to be, or when a change left a function hard to follow.
 ---
 
 # Simplify code

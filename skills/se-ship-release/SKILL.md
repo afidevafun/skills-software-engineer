@@ -1,6 +1,6 @@
 ---
 name: se-ship-release
-description: Take a change to production with a rollback and a way to see it worked. Use before any deploy, any first release of a feature, and any migration that carries risk.
+description: Ship to production with a rollback and a way to see it. Use before any deploy, any first release of a feature, and any migration that carries risk.
 ---
 
 # Ship a release

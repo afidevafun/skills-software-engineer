@@ -1,6 +1,6 @@
 ---
 name: se-interview-intent
-description: Ask one question at a time until the real goal is confirmed, not the polite version. Use when an ask is underspecified, when the requester may be describing a convention, or before any spec or code exists.
+description: Ask one question at a time until the real goal is clear. Use when an ask is underspecified, when the requester may be describing a convention, or before any spec or code exists.
 ---
 
 # Interview intent

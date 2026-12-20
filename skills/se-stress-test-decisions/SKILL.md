@@ -1,6 +1,6 @@
 ---
 name: se-stress-test-decisions
-description: Put a hard decision in front of a reviewer that tries to break it. Use before committing to an architectural choice, an irreversible change, or a claim the compiler cannot check.
+description: Put a hard decision in front of a reviewer who attacks it. Use before committing to an architectural choice, an irreversible change, or a claim the compiler cannot check.
 ---
 
 # Stress test a decision

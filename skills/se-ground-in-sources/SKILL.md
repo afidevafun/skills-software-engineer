@@ -1,6 +1,6 @@
 ---
 name: se-ground-in-sources
-description: Check the official docs for the installed version before writing framework code. Use when a library API, a framework pattern or a platform behavior decides whether the code is right.
+description: Check the official docs for the installed version first. Use when a library API, a framework pattern or a platform behavior decides whether the code is right.
 ---
 
 # Ground in sources

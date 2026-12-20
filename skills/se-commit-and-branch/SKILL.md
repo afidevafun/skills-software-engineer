@@ -1,6 +1,6 @@
 ---
 name: se-commit-and-branch
-description: Turn work into a history someone can read, review and revert. Use whenever you commit, branch, split a messy tree, or prepare a change for review.
+description: Turn work into history someone can read, review, revert. Use whenever you commit, branch, split a messy tree, or prepare a change for review.
 ---
 
 # Commit and branch

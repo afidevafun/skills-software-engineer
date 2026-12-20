@@ -1,6 +1,6 @@
 ---
 name: se-route-work
-description: Route a request to the right workflow, its finish line and its proof. Use when work starts, when a request could take two paths, or when scope, risk or evidence changes mid-work.
+description: Route a request to its workflow, finish line and proof. Use when work starts, when a request could take two paths, or when scope, risk or evidence changes mid-work.
 ---
 
 # Route work

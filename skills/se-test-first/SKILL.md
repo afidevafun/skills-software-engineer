@@ -1,6 +1,6 @@
 ---
 name: se-test-first
-description: Write the failing check first, then the code that passes it. Use for any new behavior, any bug fix and any change to existing logic, including when the request never mentions tests.
+description: Write the failing check first, then the code that passes. Use for any new behavior, any bug fix and any change to existing logic, including when the request never mentions tests.
 ---
 
 # Test first

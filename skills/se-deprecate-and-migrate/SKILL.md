@@ -1,6 +1,6 @@
 ---
 name: se-deprecate-and-migrate
-description: Remove an old system without breaking its users, and change a live schema without downtime. Use when replacing, sunsetting or consolidating something, or when renaming or dropping a column.
+description: Retire an old system and migrate live data safely. Use when replacing, sunsetting or consolidating something, or when renaming or dropping a column.
 ---
 
 # Deprecate and migrate

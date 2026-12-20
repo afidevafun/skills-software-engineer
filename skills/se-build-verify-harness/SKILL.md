@@ -1,6 +1,6 @@
 ---
 name: se-build-verify-harness
-description: Give the project one scripted way to prove the app works, then keep it honest. Use when there is no verify command, when proof is manual, or when the app has changed under an existing harness.
+description: Give the project one scripted way to prove it works. Use when there is no verify command, when proof is manual, or when the app has changed under an existing harness.
 ---
 
 # Build the verification harness

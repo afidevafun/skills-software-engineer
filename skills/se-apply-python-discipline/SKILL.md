@@ -1,6 +1,6 @@
 ---
 name: se-apply-python-discipline
-description: Make wrong states unrepresentable in Python, with a strict type check. Use for any .py change, and for a new module in a typed codebase.
+description: Make wrong states unrepresentable in Python's type system. Use for any .py change, and for a new module in a typed codebase.
 ---
 
 # Python discipline

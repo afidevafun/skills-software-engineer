@@ -1,6 +1,6 @@
 ---
 name: se-write-spec
-description: Write the requirements and success criteria before any code exists. Use when starting a feature or change that is not yet specified, or when a request bundles several capabilities.
+description: Write requirements and success criteria before any code. Use when starting a feature or change that is not yet specified, or when a request bundles several capabilities.
 ---
 
 # Write a spec

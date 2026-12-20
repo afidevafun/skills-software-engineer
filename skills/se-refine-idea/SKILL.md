@@ -1,6 +1,6 @@
 ---
 name: se-refine-idea
-description: Sharpen a vague idea into one direction with its trade-offs written down. Use when the idea is still fuzzy, when options need exploring before a plan, or when a plan needs its assumptions named.
+description: Sharpen a vague idea into one direction with trade-offs. Use when the idea is still fuzzy, when options need exploring before a plan, or when a plan needs its assumptions named.
 ---
 
 # Refine an idea
